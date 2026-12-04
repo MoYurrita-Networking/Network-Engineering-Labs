@@ -27,6 +27,7 @@ Designed and configured a small office network using Cisco Packet Tracer. The ne
 | Server0 | 192.168.10.2 | DHCP and DNS |
 | PC0 | DHCP assigned | Workstation |
 | PC1 | DHCP assigned | Workstation |
+| PC2 | DHCP assigned | Workstation |
 | Printer0 | 192.168.10.8 | Network printer |
 
 **Network:** 192.168.10.0/24
