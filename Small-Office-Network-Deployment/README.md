@@ -16,7 +16,7 @@ Designed and configured a small office network using Cisco Packet Tracer. The ne
 
 ## Network Topology
 
-*Topology diagram coming soon
+<img width="988" height="532" alt="Small Office Network Deployment" src="https://github.com/user-attachments/assets/5ce6c701-e381-4913-84d2-b9f7cb68dba6" />
 
 
 ## Network Configuration
