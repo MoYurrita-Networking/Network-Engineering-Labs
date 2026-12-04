@@ -47,7 +47,26 @@ Designed and configured a small office network using Cisco Packet Tracer. The ne
 
 Connectivity was tested using ICMP ping commands between network devices.
 
-*Screenshots and additional test results coming soon.*
+## Verification and Testing
+
+| **Test** | **Result** |
+|---|---|
+| DHCP Address Assignment (PC0, PC1, PC2) | Successful |
+| Default Gateway Assignment | Successful |
+| PC-to-Router Connectivity | Successful |
+| PC-to-Server Connectivity | Successful |
+| PC-to-Printer Connectivity | Successful |
+| Workstation-to-Workstation Connectivity | Successful |
+| Internal DNS Resolution | Successful |
+
+### DNS Verification
+
+| **Setting** | **Value** |
+|---|---|
+| DNS Server | 192.168.10.2 |
+| Internal Hostname | server.office.local |
+| Resolved IPv4 Address | 192.168.10.2 |
+| DNS Resolution | Successful |
 
 ## Tools Used
 
