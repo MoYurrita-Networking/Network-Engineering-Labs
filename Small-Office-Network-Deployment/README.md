@@ -100,3 +100,8 @@ Core network deployment and testing completed.
 ### DNS Configuration
 
 <img width="1702" height="312" alt="image" src="https://github.com/user-attachments/assets/f13d84c8-9384-4046-9cd9-712e9a061a33" />
+
+### Connectivity Verification
+
+<img width="875" height="672" alt="image" src="https://github.com/user-attachments/assets/c8e657ed-1541-4fc9-8213-f59ea8e6c108" />
+
