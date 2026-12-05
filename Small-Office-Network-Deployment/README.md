@@ -47,8 +47,6 @@ Designed and configured a small office network using Cisco Packet Tracer. The ne
 
 Connectivity was tested using ICMP ping commands between network devices.
 
-## Verification and Testing
-
 | **Test** | **Result** |
 |---|---|
 | DHCP Address Assignment (PC0, PC1, PC2) | Successful |
