@@ -28,4 +28,4 @@ Projects and lab documentation will be added as they are completed.
 
 ---
 
-**Portfolio Focus:** Network Engineering | Routing & Switching | Network Infrastructure
+**Portfolio Focus:** Network Engineering | Routing & Switching | Network Infrastructure | Security
