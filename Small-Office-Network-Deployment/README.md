@@ -76,4 +76,19 @@ Connectivity was tested using ICMP ping commands between network devices.
 
 ## Project Status
 
-Documentation and evidence are being prepared.
+## Project Status
+
+Core network deployment and testing completed.
+
+- Network infrastructure configured.
+- DHCP and DNS services operational.
+- Workstation connectivity verified.
+- Internal DNS resolution verified.
+- Supporting screenshots and documentation finalized.
+
+## Configuration Evidence
+
+### DHCP Configuration
+
+<img width="1755" height="597" alt="image" src="https://github.com/user-attachments/assets/5b66836e-d5d5-4a0c-93fb-9747e0c8c723" />
+
