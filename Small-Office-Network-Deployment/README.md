@@ -92,6 +92,11 @@ Core network deployment and testing completed.
 
 <img width="1755" height="597" alt="image" src="https://github.com/user-attachments/assets/5b66836e-d5d5-4a0c-93fb-9747e0c8c723" />
 
+### DHCP Client Configuration
+
+<img width="862" height="772" alt="image" src="https://github.com/user-attachments/assets/3043a62b-e0c2-4076-828f-70e46cac1c28" />
+
+
 ### DNS Configuration
 
 <img width="1702" height="312" alt="image" src="https://github.com/user-attachments/assets/f13d84c8-9384-4046-9cd9-712e9a061a33" />
