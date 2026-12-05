@@ -76,8 +76,6 @@ Connectivity was tested using ICMP ping commands between network devices.
 
 ## Project Status
 
-## Project Status
-
 Core network deployment and testing completed.
 
 - Network infrastructure configured.
