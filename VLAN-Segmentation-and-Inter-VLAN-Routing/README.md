@@ -1,0 +1,170 @@
+# VLAN Segmentation and Inter-VLAN Routing
+
+### Cisco Packet Tracer | Network Infrastructure Project
+
+## Project Overview
+
+## Network Objectives
+
+- Design and implement a segmented network using multiple VLANs.
+- Separate IT, Finance, and Server resources into distinct broadcast domains.
+- Configure access ports and 802.1Q trunking.
+- Implement router-on-a-stick inter-VLAN routing.
+- Configure centralized DHCP services for multiple VLANs.
+- Implement DHCP relay using `ip helper-address`.
+- Configure internal DNS resolution.
+- Verify connectivity between VLANs and network resources.
+- Test dynamic IPv4 addressing and hostname resolution.
+
+## Network Topology
+
+The network consists of:
+
+- 1 Cisco 2911 Router
+- 1 Cisco 2960 Layer 2 Switch
+- 6 Workstations
+- 1 Server
+
+The router connects to the central switch through an 802.1Q trunk link. Router subinterfaces provide default gateway services and facilitate communication between the three VLANs.
+
+The server is connected to a dedicated server VLAN and provides centralized DHCP and DNS services to the network.
+
+## VLAN and IP Addressing Design
+
+The network was divided into three VLANs to provide logical separation between departments and server resources.
+
+| VLAN | Name | Network | Default Gateway |
+|---|---|---|---|
+| 10 | IT | 192.168.10.0/24 | 192.168.10.1 |
+| 20 | FINANCE | 192.168.20.0/24 | 192.168.20.1 |
+| 30 | SERVERS | 192.168.30.0/24 | 192.168.30.1 |
+
+### Device Allocation
+
+- VLAN 10: PC0, PC1, PC2
+- VLAN 20: PC3, PC4, PC5
+- VLAN 30: Server0
+
+### Server Configuration
+
+Server0 was assigned a static IPv4 address:
+
+- IPv4 Address: `192.168.30.2`
+- Subnet Mask: `255.255.255.0`
+- Default Gateway: `192.168.30.1`
+
+Department workstations receive IPv4 addresses dynamically through DHCP.
+
+## Switch Configuration
+
+Configured the Cisco 2960 switch to support VLAN segmentation and traffic separation.
+
+- Created VLAN 10 for IT.
+- Created VLAN 20 for Finance.
+- Created VLAN 30 for Server resources.
+- Assigned workstation access ports to their respective VLANs.
+- Assigned the server connection to VLAN 30.
+- Configured GigabitEthernet0/1 as an 802.1Q trunk.
+- Enabled trunking to carry traffic for all three VLANs between the switch and router.
+
+ ## Router Configuration
+
+Implemented router-on-a-stick using a Cisco 2911 router to provide inter-VLAN routing.
+
+Configured logical subinterfaces on GigabitEthernet0/0:
+
+| Subinterface | VLAN | IP Address |
+|---|---|---|
+| G0/0.10 | 10 | 192.168.10.1 |
+| G0/0.20 | 20 | 192.168.20.1 |
+| G0/0.30 | 30 | 192.168.30.1 |
+
+Each subinterface was configured with IEEE 802.1Q encapsulation to identify and route traffic between VLANs.
+
+The router provides default gateway services for all three networks, allowing communication between otherwise separate VLANs.
+
+## DHCP Configuration
+
+Configured Server0 to provide centralized Dynamic Host Configuration Protocol (DHCP) services for the IT and Finance VLANs.
+
+Created two DHCP address pools:
+
+- **IT Pool:** 192.168.10.0/24
+- **Finance Pool:** 192.168.20.0/24
+
+Each DHCP pool provides clients with:
+- Dynamically assigned IPv4 addresses.
+- Appropriate subnet masks.
+- Department-specific default gateways.
+- DNS server information.
+
+Configured DHCP relay on router subinterfaces G0/0.10 and G0/0.20 using `ip helper-address 192.168.30.2`.
+
+This allows DHCP broadcast requests from both department VLANs to reach the centralized DHCP server located in VLAN 30.
+
+All six workstations successfully obtained IPv4 configurations through DHCP.
+
+## DNS Configuration
+
+Configured the DNS service on Server0 to provide internal hostname resolution.
+
+Created an A record:
+
+| Hostname | IPv4 Address |
+|---|---|
+| server.lab.local | 192.168.30.2 |
+
+Configured DHCP to distribute the DNS server address (192.168.30.2) to department workstations.
+
+Verified successful hostname resolution using `nslookup` and confirmed connectivity by pinging `server.lab.local` from a workstation.
+
+This allows network devices to access internal resources using hostnames rather than relying solely on IPv4 addresses.
+
+## Verification and Testing
+
+Performed connectivity and service verification to confirm proper network operation.
+
+- Verified VLAN creation and access-port assignments using `show vlan brief`.
+- Verified trunk configuration using `show interfaces trunk`.
+- Confirmed router subinterfaces and IPv4 addressing using `show ip interface brief`.
+- Verified DHCP address assignment on all six workstations using `ipconfig /all`.
+- Confirmed DHCP server identification as 192.168.30.2.
+- Tested inter-VLAN connectivity using ICMP ping.
+- Verified workstation connectivity to Server0.
+- Confirmed internal DNS resolution using `nslookup server.lab.local`.
+- Successfully pinged the server using its hostname.
+
+All configured VLANs, DHCP services, DNS services, and inter-VLAN connectivity tests were successful.
+
+## Configuration Evidence
+
+The following screenshots document the network configuration and verification process.
+
+1. **Network Topology** – Complete Packet Tracer network diagram.
+2. **VLAN Configuration** – VLAN creation and access-port assignments.
+3. **Trunk Configuration** – 802.1Q trunk verification.
+4. **Router Configuration** – Router subinterfaces and IP addressing.
+5. **DHCP Configuration** – IT and Finance DHCP pools.
+6. **DHCP Client Configuration** – Dynamic IPv4 assignments on workstations.
+7. **DHCP Relay Configuration** – Router helper-address configuration.
+8. **DNS Configuration** – Internal DNS A record.
+9. **DNS Resolution Verification** – Successful hostname lookup.
+10. **Connectivity Verification** – Successful inter-VLAN and server connectivity tests.
+
+## Project Status
+
+**Completed**
+
+- Network infrastructure designed and configured.
+- Three VLANs implemented for IT, Finance, and Server resources.
+- 802.1Q trunking configured and verified.
+- Router-on-a-stick inter-VLAN routing implemented.
+- Centralized DHCP services configured and verified.
+- DHCP relay configured across department VLANs.
+- Internal DNS services configured and tested.
+- Workstation-to-server and inter-VLAN connectivity verified.
+- Supporting screenshots and technical documentation prepared.
+
+Designed and configured a segmented enterprise-style network using Cisco Packet Tracer. The network separates IT, Finance, and Server resources into individual VLANs to establish logical network segmentation.
+
+Implemented router-on-a-stick inter-VLAN routing, centralized DHCP services, and internal DNS resolution to provide network connectivity and automated IP address assignment across multiple departments.
