@@ -105,3 +105,11 @@ Core network deployment and testing completed.
 
 <img width="875" height="672" alt="image" src="https://github.com/user-attachments/assets/c8e657ed-1541-4fc9-8213-f59ea8e6c108" />
 
+### Printer Static Config
+
+<img width="870" height="345" alt="Printer static config" src="https://github.com/user-attachments/assets/550b63db-4f3e-4b7b-8c88-9ede1743c804" />
+
+<img width="852" height="350" alt="image" src="https://github.com/user-attachments/assets/57d076f6-a301-4508-a796-9834e392c8cc" />
+
+
+
