@@ -156,6 +156,8 @@ The following screenshots document the network configuration and verification pr
 
 <img width="846" height="437" alt="image" src="https://github.com/user-attachments/assets/4ada0d81-7f4d-4215-88bc-ad3c19f56c61" />
 
+<img width="852" height="361" alt="image" src="https://github.com/user-attachments/assets/8cd4dbce-0712-4ded-858b-a7a0d1ba14d5" />
+
 
 ## Project Status
 
