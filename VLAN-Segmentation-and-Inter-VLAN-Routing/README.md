@@ -166,6 +166,32 @@ Router Config. Evidence:
 
 <img width="870" height="306" alt="image" src="https://github.com/user-attachments/assets/9ae2f83d-6697-48c3-9d37-87c8cdc16101" />
 
+DHCP Server Config. Evidence:
+
+<img width="855" height="625" alt="image" src="https://github.com/user-attachments/assets/1d977451-c2fe-41c0-b74f-01da08b78edd" />
+
+DHCP Client Config. Evidence:
+
+<img width="852" height="441" alt="image" src="https://github.com/user-attachments/assets/e9eb23c0-0931-4ecb-bcca-c9ff6ad7bade" />
+
+DHCP Relay Configuration Evidence:
+
+<img width="857" height="447" alt="image" src="https://github.com/user-attachments/assets/88f00c4b-4cd2-4555-afcd-ed3ec0e218a0" />
+
+DNS Config. Evidence:
+
+<img width="862" height="422" alt="image" src="https://github.com/user-attachments/assets/1d4bfb3a-507c-4c2b-83d4-e13f1bddee76" />
+
+DNS Verification Resolution Evidence:
+
+<img width="862" height="292" alt="image" src="https://github.com/user-attachments/assets/28883cbd-991c-4350-a882-81ab119e5dac" />
+
+Connectivity Verification Evidence:
+
+<img width="852" height="746" alt="image" src="https://github.com/user-attachments/assets/3bf73c9c-759c-4e52-9f60-e06875aa331e" />
+
+
+
 
 ## Project Status
 
