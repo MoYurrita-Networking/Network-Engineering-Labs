@@ -20,6 +20,7 @@
 
 <img width="965" height="557" alt="VLAN Segmentation Network-Topology" src="https://github.com/user-attachments/assets/04783760-e8c3-4529-ad2d-fa58616125b8" />
 
+
 The network consists of:
 
 - 1 Cisco 2911 Router
