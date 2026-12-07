@@ -154,9 +154,17 @@ The following screenshots document the network configuration and verification pr
 9. **DNS Resolution Verification** – Successful hostname lookup.
 10. **Connectivity Verification** – Successful inter-VLAN and server connectivity tests.
 
+VLAN Config. Evidence:    
+
 <img width="846" height="437" alt="image" src="https://github.com/user-attachments/assets/4ada0d81-7f4d-4215-88bc-ad3c19f56c61" />
 
+Trunk Config. Evidence:
+
 <img width="852" height="361" alt="image" src="https://github.com/user-attachments/assets/8cd4dbce-0712-4ded-858b-a7a0d1ba14d5" />
+
+Router Config. Evidence:
+
+<img width="870" height="306" alt="image" src="https://github.com/user-attachments/assets/9ae2f83d-6697-48c3-9d37-87c8cdc16101" />
 
 
 ## Project Status
