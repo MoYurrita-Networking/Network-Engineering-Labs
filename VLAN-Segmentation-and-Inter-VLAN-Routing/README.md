@@ -154,6 +154,9 @@ The following screenshots document the network configuration and verification pr
 9. **DNS Resolution Verification** – Successful hostname lookup.
 10. **Connectivity Verification** – Successful inter-VLAN and server connectivity tests.
 
+<img width="846" height="437" alt="image" src="https://github.com/user-attachments/assets/4ada0d81-7f4d-4215-88bc-ad3c19f56c61" />
+
+
 ## Project Status
 
 **Completed**
