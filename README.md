@@ -1,3 +1,6 @@
+<img width="2048" height="768" alt="Neon Network Engineering Portfolio Banner" src="https://github.com/user-attachments/assets/e8ea157d-5cce-401f-a054-57db3b61df38" />
+
+
 # Network Engineering Portfolio
 
 Hands-on networking projects, Cisco Packet Tracer labs, network configurations, and technical documentation.
