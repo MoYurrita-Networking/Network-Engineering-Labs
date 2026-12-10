@@ -1,121 +1,34 @@
-# ACL - Network Hardening
+<img width="2048" height="768" alt="Neon Network Engineering Portfolio Banner" src="https://github.com/user-attachments/assets/e8ea157d-5cce-401f-a054-57db3b61df38" />
 
-## Project Overview
 
-This project demonstrates network security configuration and hardening using Cisco Packet Tracer.
+# Network Engineering Portfolio
 
-The lab includes multiple network segments for IT, Finance, Servers, and Guest Wi-Fi. Security controls are implemented to restrict unauthorized access, isolate guest traffic, and reduce exposure from unused network interfaces.
+Hands-on networking projects, Cisco Packet Tracer labs, network configurations, and technical documentation.
 
-**Technologies Used:**
-- Cisco Packet Tracer
-- VLANs
-- Inter-VLAN Routing
-- Extended Access Control Lists (ACLs)
+## About This Portfolio
+
+This repository documents my practical development in network engineering through simulated network environments and hands-on technical exercises.
+
+## Technical Skills
+
+- Cisco IOS configuration
+- IPv4 addressing and subnetting
+- VLANs and trunking
+- Routing and switching
 - DHCP and DNS
-- Switch Port Security
-- Unused Interface Shutdown
+- Network troubleshooting
+- Network topology design
 
-- ## Network Topology
+## Tools
 
-  <img width="955" height="720" alt="image" src="https://github.com/user-attachments/assets/09f5ffac-b633-47d5-a875-eb867dd892d7" />
+- Cisco Packet Tracer
+- GitHub
+- Cisco IOS
 
+## Projects
 
-The network consists of a central switch connected to an internal router, which provides inter-VLAN routing. The internal router connects to an ISP router for external network connectivity.
+Projects and lab documentation will be added as they are completed.
 
-The network is divided into the following segments:
+---
 
-| Department / Network | VLAN | Subnet |
-|---|---:|---|
-| IT | 10 | 192.168.10.0/24 |
-| Finance | 20 | 192.168.20.0/24 |
-| Servers | 30 | 192.168.30.0/24 |
-| Guest Wi-Fi | 50 | 192.168.50.0/24 |
-
-### Network Devices
-- Router0 – ISP router
-- Router1 – Internal router
-- Switch0 – Central switch
-- Server – DHCP and DNS services
-- Access Point – Guest wireless connectivity
-
-- ## DHCP and DNS Services
-
-A centralized server in VLAN 30 provides DHCP and DNS services to support network addressing and name resolution.
-
-- DHCP dynamically assigns IP configuration to network clients.
-- DNS provides hostname-to-IP address resolution.
-- The server resides within the Server VLAN (`192.168.30.0/24`).
-
-- ## Access Control Lists (ACLs)
-
-An extended ACL named `Guest_Isolation` is configured to restrict traffic originating from the Guest Wi-Fi network.
-
-The ACL is designed to prevent guest devices from accessing internal network resources, including the IT, Finance, and Server VLANs.
-
-**Guest Network:**
-- VLAN: 50
-- Subnet: `192.168.50.0/24`
-
-This security control provides network isolation between guest wireless clients and internal business resources.
-
-## Switch Port Security
-
-Port security is configured on switch access ports to restrict the number of MAC addresses permitted to connect.
-
-The configuration includes:
-
-- Sticky MAC address learning.
-- Maximum of one secure MAC address per configured port.
-- Violation mode set to `shutdown`.
-
-When an unauthorized device triggers a port-security violation, the affected interface is placed into an error-disabled state.
-
-This helps prevent unauthorized devices from connecting to protected switchports.
-
-## Unused Interface Hardening
-
-Unused network interfaces are administratively disabled to reduce the risk of unauthorized device connections.
-
-**Switch0:**
-- FastEthernet0/8 through FastEthernet0/24 configured with `shutdown`.
-- Active endpoint connections, the trunk connection, and Guest Access Point connection remain enabled.
-
-**Router1:**
-- GigabitEthernet0/2 confirmed unused and administratively down.
-- VLAN 1 interface is also administratively down.
-
-This follows the network hardening practice of disabling unused interfaces rather than leaving them available for connection.
-
-## Configuration Evidence
-
-Screenshots will be included to demonstrate the network topology and security configurations implemented in Cisco Packet Tracer.
-
-Evidence will include:
-
-- Complete network topology.
-- VLAN and network segmentation.
-- Extended ACL configuration (`Guest_Isolation`).
-- Switch port-security configuration.
-- Unused interface shutdown configuration.
-
-- ## Testing and Verification
-
-Network security controls and connectivity will be tested to verify proper operation.
-
-Planned verification includes:
-- Confirming inter-VLAN connectivity.
-- Verifying Guest Wi-Fi isolation from internal networks.
-- Confirming DHCP address assignment and DNS resolution.
-- Verifying switch port-security operation.
-- Confirming unused interfaces remain administratively down.
-
-## Skills Demonstrated
-
-- Cisco IOS configuration and troubleshooting.
-- VLAN creation and network segmentation.
-- Inter-VLAN routing.
-- Extended ACL implementation.
-- DHCP and DNS configuration.
-- Switch port security and MAC address control.
-- Network interface hardening.
-- Network documentation using GitHub.
+**Portfolio Focus:** Network Engineering | Routing & Switching | Network Infrastructure | Security
