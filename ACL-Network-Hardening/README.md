@@ -131,18 +131,30 @@ Evidence will include:
 Network security controls and connectivity will be tested to verify proper operation.
 
 Planned verification includes:
-- Confirming inter-VLAN connectivity.
+- Confirming inter-VLAN connectivity:
 
 <img width="815" height="602" alt="image" src="https://github.com/user-attachments/assets/34635052-de43-4f87-9672-19fd37b07a33" />
 
 <img width="577" height="635" alt="image" src="https://github.com/user-attachments/assets/e2efb4ce-d6f1-48eb-890d-b2edd7f0cfbd" />
   
-- Verifying Guest Wi-Fi isolation from internal networks.
+- Verifying Guest Wi-Fi isolation from internal networks:
 
 <img width="617" height="742" alt="image" src="https://github.com/user-attachments/assets/5b76b022-644d-458a-8562-ddd6f5635299" />
 
-- Confirming DHCP address assignment and DNS resolution.
-- Verifying switch port-security operation.
+- Confirming DHCP address assignment and DNS resolution:
+
+<img width="700" height="380" alt="image" src="https://github.com/user-attachments/assets/18f92c33-a9c4-4821-977f-d4e22101c826" />
+
+<img width="867" height="332" alt="image" src="https://github.com/user-attachments/assets/f64b6801-b59d-4645-96a6-6d1a4ee0c93e" />
+
+- Verifying switch port-security operation:
+
+<img width="742" height="367" alt="image" src="https://github.com/user-attachments/assets/d31acc70-9a95-43a9-a290-bdd919cdb685" />
+
+<img width="707" height="435" alt="image" src="https://github.com/user-attachments/assets/9c098df9-467d-4534-a23f-db6bef40a50f" />
+
+
+
 - Confirming unused interfaces remain administratively down.
 
 ## Skills Demonstrated
