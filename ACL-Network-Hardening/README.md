@@ -132,7 +132,16 @@ Network security controls and connectivity will be tested to verify proper opera
 
 Planned verification includes:
 - Confirming inter-VLAN connectivity.
+
+<img width="815" height="602" alt="image" src="https://github.com/user-attachments/assets/34635052-de43-4f87-9672-19fd37b07a33" />
+  
 - Verifying Guest Wi-Fi isolation from internal networks.
+
+<img width="617" height="742" alt="image" src="https://github.com/user-attachments/assets/5b76b022-644d-458a-8562-ddd6f5635299" />
+
+<img width="577" height="635" alt="image" src="https://github.com/user-attachments/assets/e2efb4ce-d6f1-48eb-890d-b2edd7f0cfbd" />
+
+
 - Confirming DHCP address assignment and DNS resolution.
 - Verifying switch port-security operation.
 - Confirming unused interfaces remain administratively down.
