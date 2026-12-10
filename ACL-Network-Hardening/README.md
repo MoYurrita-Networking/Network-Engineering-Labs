@@ -1,4 +1,4 @@
-# ACL - Network Hardening
+# ACL / Network Hardening
 
 ## Project Overview
 
