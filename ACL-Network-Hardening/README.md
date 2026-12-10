@@ -53,6 +53,7 @@ An extended ACL named `Guest_Isolation` is configured to restrict traffic origin
 The ACL is designed to prevent guest devices from accessing internal network resources, including the IT, Finance, and Server VLANs.
 
 **Guest Network:**
+
 - VLAN: 50
 - Subnet: `192.168.50.0/24`
 
@@ -140,6 +141,9 @@ Planned verification includes:
 - Verifying Guest Wi-Fi isolation from internal networks:
 
 <img width="617" height="742" alt="image" src="https://github.com/user-attachments/assets/5b76b022-644d-458a-8562-ddd6f5635299" />
+
+<img width="512" height="295" alt="image" src="https://github.com/user-attachments/assets/9bb08ba8-b1fe-4393-8f76-3ba7385e801b" />
+
 
 - Confirming DHCP address assignment and DNS resolution:
 
