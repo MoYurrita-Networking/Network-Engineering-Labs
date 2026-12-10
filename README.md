@@ -13,15 +13,15 @@ This repository documents my practical development in network engineering throug
 
 - Cisco IOS configuration
 - IPv4 addressing and subnetting
-- VLANs and trunking
 - Routing and switching
+- VLANs and trunking
 - DHCP and DNS
-- Network troubleshooting
 - Network topology design
-- Network security and infrastructure hardening
-- Layer 2 and Layer 3 security controls
-- Access control and traffic filtering
+- Network troubleshooting
 - Network segmentation and isolation
+- Access control and traffic filtering
+- Layer 2 and Layer 3 security controls
+- Network security and infrastructure hardening
 
 ## Tools
 
