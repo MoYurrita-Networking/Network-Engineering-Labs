@@ -93,16 +93,38 @@ Screenshots will be included to demonstrate the network topology and security co
 Evidence will include:
 
 - Complete network topology.
-- VLAN and network segmentation.
+- VLAN and network segmentation:
 
 <img width="852" height="297" alt="image" src="https://github.com/user-attachments/assets/47ae4d06-fa89-43df-9a31-6c4d6bef330f" />
 
 <img width="860" height="297" alt="image" src="https://github.com/user-attachments/assets/a36f66ce-1f53-4dcf-9a20-3c6493cc92bf" />
 
 
-- Extended ACL configuration (`Guest_Isolation`).
-- Switch port-security configuration.
-- Unused interface shutdown configuration.
+- Extended ACL configuration (`Guest_Isolation`):
+
+<img width="862" height="247" alt="image" src="https://github.com/user-attachments/assets/5d2ef587-1720-4a16-889b-527fa7862b38" />
+
+<img width="665" height="737" alt="image" src="https://github.com/user-attachments/assets/772f3580-2efe-4f73-8be0-bd10f37d2b61" />
+
+
+
+
+
+  
+- Switch port-security configuration:
+
+<img width="595" height="320" alt="image" src="https://github.com/user-attachments/assets/69e88326-a767-439c-b45e-f81ac18c7bdd" />
+
+<img width="755" height="387" alt="image" src="https://github.com/user-attachments/assets/c2e289a3-5cf3-47cb-a6b8-ee6edabed0e7" />
+
+  
+- Unused interface shutdown configuration:
+
+  <img width="786" height="617" alt="image" src="https://github.com/user-attachments/assets/69867ef2-4618-45aa-822d-0faac41715bf" />
+
+  <img width="836" height="260" alt="image" src="https://github.com/user-attachments/assets/dea96c4a-ba63-409a-9ebd-277fb7a4191b" />
+
+
 
 - ## Testing and Verification
 
