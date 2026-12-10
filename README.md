@@ -18,6 +18,10 @@ This repository documents my practical development in network engineering throug
 - DHCP and DNS
 - Network troubleshooting
 - Network topology design
+- Network security and infrastructure hardening
+- Layer 2 and Layer 3 security controls
+- Access control and traffic filtering
+- Network segmentation and isolation
 
 ## Tools
 
