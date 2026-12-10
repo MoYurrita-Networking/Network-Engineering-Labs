@@ -94,6 +94,12 @@ Evidence will include:
 
 - Complete network topology.
 - VLAN and network segmentation.
+
+<img width="852" height="297" alt="image" src="https://github.com/user-attachments/assets/47ae4d06-fa89-43df-9a31-6c4d6bef330f" />
+
+<img width="860" height="297" alt="image" src="https://github.com/user-attachments/assets/a36f66ce-1f53-4dcf-9a20-3c6493cc92bf" />
+
+
 - Extended ACL configuration (`Guest_Isolation`).
 - Switch port-security configuration.
 - Unused interface shutdown configuration.
